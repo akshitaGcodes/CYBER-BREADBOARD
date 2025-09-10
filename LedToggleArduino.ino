@@ -20,29 +20,35 @@ void setup()
   pinMode(led_white, OUTPUT);
 }
 
-void loop()
-{
+void loop() {
   int switchBlueState = digitalRead(switch_1);
   int switchWhiteState = digitalRead(switch_2);
 
-  if (switchBlueState == HIGH && switchWhiteState == LOW)
+  if (switchBlueState == HIGH)
   {
-    digitalWrite(led_blue, HIGH);
-    digitalWrite(led_white, LOW);
+    if (switchWhiteState == LOW) 
+    {
+      digitalWrite(led_blue, HIGH);
+      digitalWrite(led_white, LOW);
+    } 
+    else
+    {
+      digitalWrite(led_blue, HIGH);
+      digitalWrite(led_white, HIGH);
+    }
   } 
-  else if (switchBlueState == LOW && switchWhiteState == HIGH) 
+  
+  else
   {
-    digitalWrite(led_blue, LOW);
-    digitalWrite(led_white, HIGH);
-  } 
-  else if (switchBlueState == HIGH && switchWhiteState == HIGH) 
-  {
-    digitalWrite(led_blue, HIGH);
-    digitalWrite(led_white, HIGH);
-  } 
-  else 
-  {
-    digitalWrite(led_blue, LOW);
-    digitalWrite(led_white, LOW);
+    if (switchWhiteState == HIGH) 
+    {
+      digitalWrite(led_blue, LOW);
+      digitalWrite(led_white, HIGH);
+    }
+    else 
+    {
+      digitalWrite(led_blue, LOW);
+      digitalWrite(led_white, LOW);
+    }
   }
 }
