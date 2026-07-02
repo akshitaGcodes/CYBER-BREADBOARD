@@ -1,0 +1,30 @@
+Project: LED Toggle 
+--------------------------------------------------------------------
+
+📌 OBJECTIVE
+--------------------------------------------------------------------
+Design and program an interactive digital interface that dynamically toggles a Blue LED and a White LED based on the concurrent input states of two independent push-button switches.
+
+📌AIM: 
+--------------------------------------------------------------------
+* Switch 1 is pressed (HIGH) -> Blue LED turns ON, White LED stays OFF
+* Switch 2 is pressed (HIGH) -> Blue LED stays OFF, White LED turns ON
+* Both switches are pressed   -> Both LEDs turn ON
+* No switches are pressed     -> Both LEDs stay OFF
+      
+🛠️ HARDWARE MANIFEST:
+--------------------------------------------------------------------
+1. Microcontroller: Arduino Uno R3 (1x)
+2. Prototyping: Solderless Breadboard (1x)
+3. Actuators: Push-Button Switches (2x)
+4. Emitters: 
+   - 5mm Blue LED (1x)
+   - 5mm White LED (1x)
+5. Current-Limiting Resistors (LED Protection): 220 Ω (2x)
+6. Pull-Down Resistors (Switch Stability): 10 kΩ (2x)
+7. Interconnects: Solid-core jumper wires as required
+
+🌐 SIMULATION ENVIRONMENT:
+--------------------------------------------------------------------
+This circuit architecture was mapped, constructed, and successfully validated within the Autodesk Tinkercad virtual suite.
+https://www.tinkercad.com/things/0gbbX8Di5wc-toggle-led-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=3MnA0SPX9KbKin6d2POAOFfIHvJ3IxvYVDL-u8B-DB0
