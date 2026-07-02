@@ -39,7 +39,7 @@ CYBER-BREADBOARD/
 ├── 02_Dice_Simulator/
 │   ├── main.ino                    # Core randomizer firmware
 │   ├── circuit_layout.png          # Main pin mapping layout
-│   ├── dice__simulator_layout.png  # Secondary wiring layout capture
+│   ├── dice__simulator_layout.pdf  # Wiring Schematics
 │   └── dice_simulator.txt          # Project notes/documentation
 │
 └── README.md                       # Master Control Dashboard
