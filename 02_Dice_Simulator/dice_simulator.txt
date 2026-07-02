@@ -1,0 +1,31 @@
+Project: Digital Dice Simulator
+
+
+📌 OBJECTIVE
+--------------------------------------------------------------------
+Design and program an interactive digital dice that generates a random number from 1 to 6 when a button is pressed, displaying the result on a 7-segment display alongside a buzzer audio notification.
+
+📌 AIM: 
+--------------------------------------------------------------------
+* Push button is pressed -> System triggers a rolling effect or randomizer sequence
+* A pseudo-random number (1-6) is generated
+* The corresponding number lights up cleanly on the 7-segment display
+* The piezo buzzer emits a short audio tone to signal the completed roll
+      
+🛠️ HARDWARE MANIFEST:
+--------------------------------------------------------------------
+1. Microcontroller: Arduino Uno R3 (1x)
+2. Prototyping: Solderless Breadboard (1x)
+3. Input Actuator: Push-Button Switch (1x)
+4. Audio Output: Piezo Buzzer (1x)
+5. Visual Output: Common Cathode / Anode 7-Segment Display (1x)
+6. Current-Limiting Resistors (Segment Protection): 220 Ω (7x)
+7. Pull-Down Resistors (Switch Stability): 10 kΩ (1x)
+8. Interconnects: Solid-core jumper wires as required
+
+
+🌐 SIMULATION ENVIRONMENT:
+--------------------------------------------------------------------
+This circuit architecture was mapped, constructed, and successfully validated within the Autodesk Tinkercad virtual suite.
+
+https://www.tinkercad.com/things/0lHERAOOUfd-dice-simulator-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=SQ3393IXcO6CbcJczEAn5R1lCHMObyzGnk-83VlKgsY
