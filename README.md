@@ -1,29 +1,45 @@
-# ledToggleArduino
-A simple code to turn two Led's Blue and White on and off corresponding to the state of the switches.
+# ⚡ THE CYBER-BREADBOARD: VIRTUAL CIRCUITS SUITE
 
-AIM : LED Toggle 
-      • switch1 is high blue LED should be ON and switch2 is low white LED should be OFF
-      • switch2 is high blue LED should be OFF and swtich1 is low white LED should be ON
-      • both switches are high both LEDs should be ON
-      • both switches are low both LEDs should be OFF
-      
-MATERIALS USED (Hardware) :-
-1.) Arduino Uno
-2.) Bread Board 
-3.) Connecting wires (as needed)
-4.) 2 * 220 ohm Resistors
-5.) 2 * 10 Kohms Resistors
-6.) 2 Push Buttons 
-7.) 1 Blue LED  
-8.) 1 White LED 
+Welcome to **The Cyber-Breadboard**! This repository houses multiple mini projects of embedded systems prototypes, micro-controller firmware builds, and digital logic circuits—where most of them are engineered entirely within Autodesk Tinkercad.
 
-SIMULATION :-
-This circuit was built and tested using TinkerCad 
-https://www.tinkercad.com/things/0gbbX8Di5wc-toggle-led-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=3MnA0SPX9KbKin6d2POAOFfIHvJ3IxvYVDL-u8B-DB0
+By simulating hardware layouts in a browser-based matrix, this workspace focuses on bare-metal C++ programming logic, component mapping, and real-time electronic safety constraints without the physical limitation of loose wires and fried components.
 
-FILES :-
-1.)Code - For led toggle(Arduino sketch for LED toggle logic )
-Two versions of the code file.
-2.)Circuit diagram - (Visual layout of the circuit)
-3.)ReadMe File - (Project overview and instructions)
+---
 
+## 🎛️ Virtual Lab Dashboard
+
+This central matrix links directly to live, interactive simulation layouts and raw source blueprints. 
+
+| # | Project Name | Simulated Core Hardware | Core Concepts Tested | Live Interactive Lab | Source Code |
+|---|---|---|---|---|---|
+| 01 | **LED Toggle Engine** | Arduino Uno, Push Button, Resistor, LED | GPIO State Inversion, Hardware Input, Signal Debouncing | [🌐 Run Simulation](https://www.tinkercad.com/things/0gbbX8Di5wc-toggle-led-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=3MnA0SPX9KbKin6d2POAOFfIHvJ3IxvYVDL-u8B-DB0) | [💻 View Code](./01_LED_Toggle/led_toggle_v2.ino) |
+| 02 | **Digital Dice Simulator** | Arduino Uno, 7-Segment / Multi-LED Array | Pseudo-Random Numbers (PRNG), Digit Array Mapping | [🌐 Run Simulation](https://www.tinkercad.com/things/0lHERAOOUfd-dice-simulator-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=SQ3393IXcO6CbcJczEAn5R1lCHMObyzGnk-83VlKgsY) | [💻 View Code](./02_Dice_Simulator/main.ino) |
+
+---
+
+## 🚀 Upcoming Experiments (Under Construction)
+
+New experiments might be added soon. ✨
+
+---
+
+## 📂 Repository Architecture
+
+Each module is isolated into its own folder with a clean directory blueprint so the root directory stays spotless:
+
+```text
+CYBER-BREADBOARD/
+│
+├── 01_LED_Toggle/
+│   ├── led_toggle.ino              # Initial firmware version
+│   ├── led_toggle_v2.ino           # Updated stable logic code
+│   ├── led_toggle_circuit_layout.png # Tinkercad schematic screenshot
+│   └── led_toggle.txt              # Project notes/documentation
+│
+├── 02_Dice_Simulator/
+│   ├── main.ino                    # Core randomizer firmware
+│   ├── circuit_layout.png          # Main pin mapping layout
+│   ├── dice__simulator_layout.png  # Secondary wiring layout capture
+│   └── dice_simulator.txt          # Project notes/documentation
+│
+└── README.md                       # Master Control Dashboard
