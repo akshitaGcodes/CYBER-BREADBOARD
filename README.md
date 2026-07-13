@@ -4,6 +4,8 @@ Welcome to **The Cyber-Breadboard**! This repository houses multiple mini projec
 
 By simulating hardware layouts in a browser-based matrix, this workspace focuses on bare-metal C++ programming logic, component mapping, and real-time electronic safety constraints without the physical limitation of loose wires and fried components.
 
+Just my personal playground for throwing together virtual electronics - a casual space where I break down microcontroller logic, mess around with virtual components, and post whatever I build.
+
 ---
 
 ## 🎛️ Virtual Lab Dashboard
