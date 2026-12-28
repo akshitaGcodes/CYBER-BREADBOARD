@@ -16,6 +16,7 @@ This central matrix links directly to live, interactive simulation layouts and r
 |---|---|---|---|---|---|
 | 01 | **LED Toggle Engine** | Arduino Uno, Push Button, Resistor, LED | GPIO State Inversion, Hardware Input, Signal Debouncing | [🌐 Run Simulation](https://www.tinkercad.com/things/0gbbX8Di5wc-toggle-led-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=3MnA0SPX9KbKin6d2POAOFfIHvJ3IxvYVDL-u8B-DB0) | [💻 View Code](./01_LED_Toggle/led_toggle_v2.ino) |
 | 02 | **Digital Dice Simulator** | Arduino Uno, 7-Segment / Multi-LED Array | Pseudo-Random Numbers (PRNG), Digit Array Mapping | [🌐 Run Simulation](https://www.tinkercad.com/things/0lHERAOOUfd-dice-simulator-/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=SQ3393IXcO6CbcJczEAn5R1lCHMObyzGnk-83VlKgsY) | [💻 View Code](./02_Dice_Simulator/main.ino) |
+| 03 | **Beam Break Alarm** | BJT , Photoresistor , Buzzer | Using a BJT  | [🌐 Run Simulation](https://www.tinkercad.com/things/1d3rBEPzJgd-be-project-tester/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=Pd5i2OKfDTygv_dvQZ7pl7T0HKDV_Cd4WAnWRRQSQys) | N.A |
 
 ---
 
