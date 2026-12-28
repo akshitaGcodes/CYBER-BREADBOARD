@@ -45,4 +45,9 @@ CYBER-BREADBOARD/
 │   ├── dice__simulator_layout.pdf  # Wiring Schematics
 │   └── dice_simulator.txt          # Project notes/documentation
 │
+├── 03_Beam_Break_Alarm/
+│   ├── circuit_layout.png          # Main pin mapping layout
+│   ├── Components.txt              # Wiring Schematics
+│   └── Beam_Break_Alarm.pdf        # Project notes/documentation
+│
 └── README.md                       # Master Control Dashboard
