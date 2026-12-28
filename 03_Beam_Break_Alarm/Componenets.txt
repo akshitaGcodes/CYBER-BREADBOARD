@@ -1,0 +1,10 @@
+The components used include: - 
+1. Breadboard 
+2. LDR 
+3. 10 kΩ resistor 
+4. Connecting Wires 
+5. Buzzer 
+6. LED 
+7. 9V battery 
+8. Laser Pointer 
+9. Transistor (BC547)
